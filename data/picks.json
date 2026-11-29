@@ -4849,7 +4849,21 @@
   "ev": 0.0693,
   "minOdds": 4.046,
   "stake": 3,
-  "ref": "gemiddelde bookmakers"
+  "ref": "gemiddelde bookmakers",
+  "close": {
+   "ref": [
+    2.23,
+    4.1,
+    2.96
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.182,
+    3.883,
+    2.808
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1636438|1x2|-|2",
@@ -5331,7 +5345,21 @@
   "ev": 0.0532,
   "minOdds": 2.64,
   "stake": 4,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.78,
+    3.91,
+    2.41
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.693,
+    3.762,
+    2.357
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1575232|1x2|-|2",
@@ -5357,7 +5385,21 @@
   "ev": 0.0473,
   "minOdds": 4.426,
   "stake": 2,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.75,
+    4.63,
+    4.1
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.721,
+    4.416,
+    4.034
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1570466|1x2|-|0",
@@ -5917,7 +5959,21 @@
   "ev": 0.0458,
   "minOdds": 2.955,
   "stake": 3,
-  "ref": "gemiddelde bookmakers"
+  "ref": "gemiddelde bookmakers",
+  "close": {
+   "ref": [
+    2.83,
+    3.87,
+    2.38
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.721,
+    3.606,
+    2.339
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1552225|ou|3.5|1",
@@ -6869,7 +6925,19 @@
   "ev": 0.0568,
   "minOdds": 1.924,
   "stake": 8,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.13,
+    1.65
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.133,
+    1.677
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1584471|dnb|0|0",
@@ -6973,7 +7041,19 @@
   "ev": 0.063,
   "minOdds": 1.815,
   "stake": 10,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.68,
+    2.26
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.67,
+    2.182
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1550210|dnb|0|1",
@@ -7143,7 +7223,21 @@
   "ev": 0.0312,
   "minOdds": 1.299,
   "stake": 10,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    10,
+    7.42,
+    1.2
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    11.066,
+    7.167,
+    1.21
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1635682|ou|4.5|0",
@@ -7820,7 +7914,21 @@
   "ev": 0.0654,
   "minOdds": 4.061,
   "stake": 3,
-  "ref": "gemiddelde bookmakers"
+  "ref": "gemiddelde bookmakers",
+  "close": {
+   "ref": [
+    2.05,
+    3.43,
+    3.96
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.97,
+    3.382,
+    3.749
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1552240|ah|-2|0",
@@ -8394,7 +8502,21 @@
   "ev": 0.0391,
   "minOdds": 1.893,
   "stake": 5,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.98,
+    3.72,
+    3.88
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.929,
+    3.676,
+    3.811
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1636255|1x2|-|2",
@@ -9174,7 +9296,21 @@
   "ev": 0.0376,
   "minOdds": 3.375,
   "stake": 2,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.23,
+    4.1,
+    2.96
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.182,
+    3.883,
+    2.808
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1636305|1x2|-|2",
@@ -9240,7 +9376,21 @@
   "ev": 0.0323,
   "minOdds": 3.642,
   "stake": 2,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    3.81,
+    3.99,
+    1.93
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    3.508,
+    3.798,
+    1.899
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1636277|1x2|-|0",
@@ -9332,7 +9482,21 @@
   "ev": 0.1133,
   "minOdds": 3.608,
   "stake": 5,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.26,
+    3.32,
+    3.27
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.161,
+    3.403,
+    3.032
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1552238|ou|3.5|0",
@@ -9436,7 +9600,19 @@
   "ev": 0.0505,
   "minOdds": 1.961,
   "stake": 6,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2,
+    1.89
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.936,
+    1.866
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1636315|1x2|-|2",
@@ -9904,7 +10080,21 @@
   "ev": 0.0333,
   "minOdds": 3.289,
   "stake": 2,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    3.22,
+    3.59,
+    2.27
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    3.083,
+    3.543,
+    2.222
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1575237|1x2|-|0",
@@ -10050,7 +10240,21 @@
   "ev": 0.0508,
   "minOdds": 3.921,
   "stake": 2,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    3.81,
+    3.89,
+    1.95
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    3.603,
+    3.73,
+    1.922
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1570468|ou|3.5|0",
@@ -10568,7 +10772,21 @@
   "ev": 0.0584,
   "minOdds": 2.112,
   "stake": 6,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.17,
+    3.26,
+    3.8
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.15,
+    3.221,
+    3.551
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1550212|1x2|-|2",
@@ -10620,7 +10838,21 @@
   "ev": 0.0486,
   "minOdds": 5.648,
   "stake": 1,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.56,
+    4.65,
+    5.67
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.542,
+    4.487,
+    5.473
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1575238|1x2|-|0",
@@ -10804,7 +11036,21 @@
   "ev": 0.0554,
   "minOdds": 2.342,
   "stake": 5,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.23,
+    4.1,
+    2.96
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.182,
+    3.883,
+    2.808
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1575245|1x2|-|2",
@@ -10882,7 +11128,21 @@
   "ev": 0.039,
   "minOdds": 2.577,
   "stake": 3,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.97,
+    3.52,
+    2.44
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.844,
+    3.447,
+    2.412
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1551902|ou|2.5|1",
@@ -11112,7 +11372,21 @@
   "ev": 0.0412,
   "minOdds": 2.077,
   "stake": 5,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    4.26,
+    3.5,
+    1.95
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    4.009,
+    3.49,
+    1.927
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1552241|1x2|-|2",
@@ -11138,7 +11412,21 @@
   "ev": 0.0301,
   "minOdds": 2.05,
   "stake": 4,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    3.81,
+    3.89,
+    1.95
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    3.603,
+    3.73,
+    1.922
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1575235|ah|2|0",
@@ -11228,7 +11516,21 @@
   "ev": 0.0513,
   "minOdds": 2.381,
   "stake": 4,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.29,
+    3.72,
+    3.07
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.271,
+    3.561,
+    2.949
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1570470|ah|-3|1",
@@ -11330,7 +11632,21 @@
   "ev": 0.0322,
   "minOdds": 1.946,
   "stake": 4,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    3.67,
+    3.77,
+    2.03
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    3.61,
+    3.729,
+    1.957
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1552832|ou|2.5|0",
@@ -11512,7 +11828,21 @@
   "ev": 0.0592,
   "minOdds": 3.695,
   "stake": 3,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.26,
+    3.32,
+    3.27
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.161,
+    3.403,
+    3.032
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1550213|1x2|-|0",
@@ -11538,7 +11868,21 @@
   "ev": 0.0538,
   "minOdds": 4.887,
   "stake": 2,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    4.67,
+    4.37,
+    1.69
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    4.621,
+    4.197,
+    1.668
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1557494|1x2|-|2",
@@ -11616,7 +11960,19 @@
   "ev": 0.0477,
   "minOdds": 1.986,
   "stake": 6,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.88,
+    2.03
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.862,
+    1.96
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1550209|ou|2.5|1",
@@ -11694,6 +12050,96 @@
   "ev": 0.0305,
   "minOdds": 1.649,
   "stake": 6,
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.56,
+    2.53
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.58,
+    2.363
+   ],
+   "bron": "laatste API-waarneming"
+  }
+ },
+ {
+  "id": "1557488|1x2|-|2",
+  "at": "2026-11-29T17:11:03.987Z",
+  "c": "ENG1",
+  "d": "2026-12-02",
+  "t": "21:15",
+  "ko": "2026-12-02T20:15:00Z",
+  "h": "Bournemouth",
+  "a": "Brighton",
+  "src": "api",
+  "fid": "1557488",
+  "div": null,
+  "mk": "1x2",
+  "line": null,
+  "side": 2,
+  "label": "2 Brighton & Hove Albion",
+  "odds": 3.15,
+  "bm": "Unibet",
+  "p": 0.3433,
+  "pMarkt": 0.3474,
+  "pModel": 0.3193,
+  "ev": 0.0813,
+  "minOdds": 3.001,
+  "stake": 5,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1575547|ah|-2|1",
+  "at": "2026-11-29T17:11:03.987Z",
+  "c": "POR1",
+  "d": "2026-11-30",
+  "t": "21:15",
+  "ko": "2026-11-30T20:15:00Z",
+  "h": "Benfica",
+  "a": "Famalicao",
+  "src": "api",
+  "fid": "1575547",
+  "div": null,
+  "mk": "ah",
+  "line": -2,
+  "side": 1,
+  "label": "Famalicão +2",
+  "odds": 2.05,
+  "bm": "Bet365",
+  "p": 0.5263,
+  "pMarkt": 0.5014,
+  "pModel": 0.6616,
+  "ev": 0.062,
+  "minOdds": 1.973,
+  "stake": 9,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1557493|ah|-1.25|0",
+  "at": "2026-11-29T17:11:03.987Z",
+  "c": "ENG1",
+  "d": "2026-12-02",
+  "t": "20:30",
+  "ko": "2026-12-02T19:30:00Z",
+  "h": "Liverpool",
+  "a": "Sunderland",
+  "src": "api",
+  "fid": "1557493",
+  "div": null,
+  "mk": "ah",
+  "line": -1.25,
+  "side": 0,
+  "label": "Liverpool −1,25",
+  "odds": 1.92,
+  "bm": "Bet365",
+  "p": 0.5412,
+  "pMarkt": 0.5302,
+  "pModel": 0.6025,
+  "ev": 0.0348,
+  "minOdds": 1.91,
+  "stake": 5,
   "ref": "Pinnacle"
  }
 ]
