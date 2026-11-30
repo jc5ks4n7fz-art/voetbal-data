@@ -1,5 +1,5 @@
 {
- "tijd": "2026-11-29 23:09 UTC",
+ "tijd": "2026-11-30 15:29 UTC",
  "ok": true,
  "melding": "ok",
  "log": [
@@ -17,13 +17,13 @@
   "UCL 2026 (id 2, 'UEFA Champions League'): 234 duels",
   "UEL 2026 (id 3, 'UEFA Europa League'): 224 duels",
   "UECL 2026 (id 848, 'UEFA Europa Conference League'): 366 duels",
-  "blessures 2026: 11078 meldingen",
-  "36 gespeelde duels zonder statistieken",
-  "opstellingen: 36 duels opgehaald, 0 nog te doen, 6663 met opstelling",
-  "verzoeken gebruikt: 100, over volgens API: 7263; duels met xG: 9311"
+  "blessures 2026: 11137 meldingen",
+  "0 gespeelde duels zonder statistieken",
+  "opstellingen: 0 duels opgehaald, 0 nog te doen, 6663 met opstelling",
+  "verzoeken gebruikt: 28, over volgens API: 7399; duels met xG: 9311"
  ],
  "duels": 13832,
  "met_xg": 9311,
- "verzoeken": 100,
- "over": 7263
+ "verzoeken": 28,
+ "over": 7399
 }
