@@ -5243,7 +5243,21 @@
   "ev": 0.1258,
   "minOdds": 3.934,
   "stake": 5,
-  "ref": "gemiddelde bookmakers"
+  "ref": "gemiddelde bookmakers",
+  "close": {
+   "ref": [
+    3.91,
+    4.28,
+    1.84
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    3.889,
+    4.011,
+    1.783
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1551890|ah|-1|0",
@@ -5661,7 +5675,21 @@
   "ev": 0.0422,
   "minOdds": 2.155,
   "stake": 4,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.17,
+    3.64,
+    3.45
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.12,
+    3.542,
+    3.286
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1557473|ou|3.5|0",
@@ -7159,7 +7187,21 @@
   "ev": 0.0343,
   "minOdds": 2.041,
   "stake": 4,
-  "ref": "gemiddelde bookmakers"
+  "ref": "gemiddelde bookmakers",
+  "close": {
+   "ref": [
+    3.91,
+    4.28,
+    1.84
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    3.889,
+    4.011,
+    1.783
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1552225|ah|-3|1",
@@ -7534,7 +7576,21 @@
   "ev": 0.1112,
   "minOdds": 1.928,
   "stake": 10,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.77,
+    3.93,
+    4.7
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.754,
+    3.713,
+    4.429
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1552239|ah|1|1",
@@ -7560,7 +7616,19 @@
   "ev": 0.1017,
   "minOdds": 2.621,
   "stake": 9,
-  "ref": "gemiddelde bookmakers"
+  "ref": "gemiddelde bookmakers",
+  "close": {
+   "ref": [
+    1.62,
+    2.4
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.608,
+    2.288
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1552238|ah|-2|1",
@@ -9190,7 +9258,21 @@
   "ev": 0.0479,
   "minOdds": 5.898,
   "stake": 1,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    5.68,
+    4.9,
+    1.53
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    5.124,
+    4.579,
+    1.508
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1551899|1x2|-|0",
@@ -11102,7 +11184,21 @@
   "ev": 0.0435,
   "minOdds": 3.751,
   "stake": 2,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.97,
+    3.55,
+    4.24
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.931,
+    3.55,
+    3.9
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1557481|1x2|-|2",
@@ -11206,7 +11302,21 @@
   "ev": 0.0332,
   "minOdds": 2.642,
   "stake": 3,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.6,
+    3.41,
+    2.89
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.52,
+    3.362,
+    2.741
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1584475|ou|2.5|0",
@@ -11270,7 +11380,19 @@
   "ev": 0.0465,
   "minOdds": 2.087,
   "stake": 5,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.97,
+    1.92
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.919,
+    1.864
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1551904|ah|-0.75|1",
@@ -11998,7 +12120,19 @@
   "ev": 0.0393,
   "minOdds": 2.061,
   "stake": 5,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.9,
+    2.01
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.867,
+    1.962
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1575242|1x2|-|2",
@@ -12141,5 +12275,395 @@
   "minOdds": 1.91,
   "stake": 5,
   "ref": "Pinnacle"
+ },
+ {
+  "id": "1584487|1x2|-|2",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "TUR1",
+  "d": "2026-12-06",
+  "t": "11:30",
+  "ko": "2026-12-06T10:30:00Z",
+  "h": "Erzurumspor FK",
+  "a": "Kocaelispor",
+  "src": "api",
+  "fid": "1584487",
+  "div": null,
+  "mk": "1x2",
+  "line": null,
+  "side": 2,
+  "label": "2 Kocaelispor",
+  "odds": 3.25,
+  "bm": "Jacks",
+  "p": 0.354,
+  "pMarkt": 0.332,
+  "pModel": 0.4817,
+  "ev": 0.1505,
+  "minOdds": 2.91,
+  "stake": 8,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1552247|1x2|-|2",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "NED1",
+  "d": "2026-12-06",
+  "t": "12:15",
+  "ko": "2026-12-06T11:15:00Z",
+  "h": "Heerenveen",
+  "a": "Cambuur",
+  "src": "api",
+  "fid": "1552247",
+  "div": null,
+  "mk": "1x2",
+  "line": null,
+  "side": 2,
+  "label": "2 Cambuur",
+  "odds": 5.8,
+  "bm": "LeoVegas",
+  "p": 0.195,
+  "pMarkt": 0.1985,
+  "pModel": 0.1761,
+  "ev": 0.1312,
+  "minOdds": 5.281,
+  "stake": 3,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1552243|ah|-2|1",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "NED1",
+  "d": "2026-12-06",
+  "t": "14:30",
+  "ko": "2026-12-06T13:30:00Z",
+  "h": "Ajax",
+  "a": "Utrecht",
+  "src": "api",
+  "fid": "1552243",
+  "div": null,
+  "mk": "ah",
+  "line": -2,
+  "side": 1,
+  "label": "Utrecht +2",
+  "odds": 1.78,
+  "bm": "Bet365",
+  "p": 0.6194,
+  "pMarkt": 0.6123,
+  "pModel": 0.6585,
+  "ev": 0.0816,
+  "minOdds": 1.675,
+  "stake": 10,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1550208|1x2|-|0",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "ITA1",
+  "d": "2026-11-30",
+  "t": "20:45",
+  "ko": "2026-11-30T19:45:00Z",
+  "h": "Cagliari",
+  "a": "AC Milan",
+  "src": "api",
+  "fid": "1550208",
+  "div": null,
+  "mk": "1x2",
+  "line": null,
+  "side": 0,
+  "label": "1 Cagliari",
+  "odds": 5.25,
+  "bm": "Jacks",
+  "p": 0.1997,
+  "pMarkt": 0.1963,
+  "pModel": 0.2194,
+  "ev": 0.0483,
+  "minOdds": 5.158,
+  "stake": 1,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1575242|ah|-0.25|0",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "GER1",
+  "d": "2026-12-05",
+  "t": "15:30",
+  "ko": "2026-12-05T14:30:00Z",
+  "h": "SC Freiburg",
+  "a": "1899 Hoffenheim",
+  "src": "api",
+  "fid": "1575242",
+  "div": null,
+  "mk": "ah",
+  "line": -0.25,
+  "side": 0,
+  "label": "SC Freiburg −0,25",
+  "odds": 1.88,
+  "bm": "Bet365",
+  "p": 0.5578,
+  "pMarkt": 0.5397,
+  "pModel": 0.6563,
+  "ev": 0.0435,
+  "minOdds": 1.853,
+  "stake": 7,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1550219|1x2|-|2",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "ITA1",
+  "d": "2026-12-07",
+  "t": "20:45",
+  "ko": "2026-12-07T19:45:00Z",
+  "h": "Fiorentina",
+  "a": "Cagliari",
+  "src": "api",
+  "fid": "1550219",
+  "div": null,
+  "mk": "1x2",
+  "line": null,
+  "side": 2,
+  "label": "2 Cagliari",
+  "odds": 5.5,
+  "bm": "Bet365",
+  "p": 0.1883,
+  "pMarkt": 0.1838,
+  "pModel": 0.2153,
+  "ev": 0.0359,
+  "minOdds": 5.469,
+  "stake": 1,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1584476|1x2|-|1",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "TUR1",
+  "d": "2026-11-30",
+  "t": "19:00",
+  "ko": "2026-11-30T18:00:00Z",
+  "h": "Beşiktaş",
+  "a": "Galatasaray",
+  "src": "api",
+  "fid": "1584476",
+  "div": null,
+  "mk": "1x2",
+  "line": null,
+  "side": 1,
+  "label": "X gelijk",
+  "odds": 4,
+  "bm": "Bet365",
+  "p": 0.2589,
+  "pMarkt": 0.2601,
+  "pModel": 0.2521,
+  "ev": 0.0356,
+  "minOdds": 3.978,
+  "stake": 1,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1551908|1x2|-|2",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "NED2",
+  "d": "2026-12-04",
+  "t": "20:00",
+  "ko": "2026-12-04T19:00:00Z",
+  "h": "Helmond Sport",
+  "a": "Jong Utrecht",
+  "src": "api",
+  "fid": "1551908",
+  "div": null,
+  "mk": "1x2",
+  "line": null,
+  "side": 2,
+  "label": "2 Jong FC Utrecht",
+  "odds": 3.05,
+  "bm": "Jacks",
+  "p": 0.3388,
+  "pMarkt": 0.3487,
+  "pModel": 0.2842,
+  "ev": 0.0333,
+  "minOdds": 3.04,
+  "stake": 2,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1552251|ah|3|0",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "NED1",
+  "d": "2026-12-05",
+  "t": "16:30",
+  "ko": "2026-12-05T15:30:00Z",
+  "h": "Willem II",
+  "a": "Feyenoord",
+  "src": "api",
+  "fid": "1552251",
+  "div": null,
+  "mk": "ah",
+  "line": 3,
+  "side": 0,
+  "label": "Willem II +3",
+  "odds": 1.4,
+  "bm": "Bet365",
+  "p": 0.7425,
+  "pMarkt": 0.7319,
+  "pModel": 0.7974,
+  "ev": 0.0332,
+  "minOdds": 1.395,
+  "stake": 10,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1557496|1x2|-|2",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "ENG1",
+  "d": "2026-12-03",
+  "t": "21:00",
+  "ko": "2026-12-03T20:00:00Z",
+  "h": "Tottenham",
+  "a": "Fulham",
+  "src": "api",
+  "fid": "1557496",
+  "div": null,
+  "mk": "1x2",
+  "line": null,
+  "side": 2,
+  "label": "2 Fulham",
+  "odds": 4.6,
+  "bm": "LeoVegas",
+  "p": 0.2245,
+  "pMarkt": 0.2181,
+  "pModel": 0.2624,
+  "ev": 0.0328,
+  "minOdds": 4.588,
+  "stake": 1,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1551912|1x2|-|0",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "NED2",
+  "d": "2026-12-04",
+  "t": "20:00",
+  "ko": "2026-12-04T19:00:00Z",
+  "h": "Waalwijk",
+  "a": "Jong AZ",
+  "src": "api",
+  "fid": "1551912",
+  "div": null,
+  "mk": "1x2",
+  "line": null,
+  "side": 0,
+  "label": "1 RKC Waalwijk",
+  "odds": 1.68,
+  "bm": "Jacks",
+  "p": 0.6147,
+  "pMarkt": 0.6118,
+  "pModel": 0.631,
+  "ev": 0.0327,
+  "minOdds": 1.676,
+  "stake": 6,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1570476|ah|-2.75|1",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "ESP1",
+  "d": "2026-12-05",
+  "t": "21:00",
+  "ko": "2026-12-05T20:00:00Z",
+  "h": "Barcelona",
+  "a": "Celta Vigo",
+  "src": "api",
+  "fid": "1570476",
+  "div": null,
+  "mk": "ah",
+  "line": -2.75,
+  "side": 1,
+  "label": "Celta Vigo +2,75",
+  "odds": 1.92,
+  "bm": "Bet365",
+  "p": 0.5392,
+  "pMarkt": 0.5286,
+  "pModel": 0.598,
+  "ev": 0.032,
+  "minOdds": 1.916,
+  "stake": 5,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1552838|ah|-1|1",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "FRA1",
+  "d": "2026-12-05",
+  "t": "17:15",
+  "ko": "2026-12-05T16:15:00Z",
+  "h": "Lille",
+  "a": "Auxerre",
+  "src": "api",
+  "fid": "1552838",
+  "div": null,
+  "mk": "ah",
+  "line": -1,
+  "side": 1,
+  "label": "Auxerre +1",
+  "odds": 1.98,
+  "bm": "Bet365",
+  "p": 0.5267,
+  "pMarkt": 0.5192,
+  "pModel": 0.5689,
+  "ev": 0.0317,
+  "minOdds": 1.976,
+  "stake": 5,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1551910|1x2|-|1",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "NED2",
+  "d": "2026-12-04",
+  "t": "20:00",
+  "ko": "2026-12-04T19:00:00Z",
+  "h": "MVV",
+  "a": "Dordrecht",
+  "src": "api",
+  "fid": "1551910",
+  "div": null,
+  "mk": "1x2",
+  "line": null,
+  "side": 1,
+  "label": "X gelijk",
+  "odds": 3.75,
+  "bm": "Jacks",
+  "p": 0.2751,
+  "pMarkt": 0.2779,
+  "pModel": 0.2573,
+  "ev": 0.0316,
+  "minOdds": 3.744,
+  "stake": 1,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1552244|1x2|-|0",
+  "at": "2026-11-30T00:48:48.826Z",
+  "c": "NED1",
+  "d": "2026-12-05",
+  "t": "20:00",
+  "ko": "2026-12-05T19:00:00Z",
+  "h": "AZ Alkmaar",
+  "a": "PSV Eindhoven",
+  "src": "api",
+  "fid": "1552244",
+  "div": null,
+  "mk": "1x2",
+  "line": null,
+  "side": 0,
+  "label": "1 AZ",
+  "odds": 3.25,
+  "bm": "LeoVegas",
+  "p": 0.3173,
+  "pMarkt": 0.3212,
+  "pModel": 0.2949,
+  "ev": 0.0311,
+  "minOdds": 3.246,
+  "stake": 2,
+  "ref": "gemiddelde bookmakers"
  }
 ]

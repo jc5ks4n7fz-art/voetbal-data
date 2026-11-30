@@ -1,25 +1,25 @@
 {
- "tijd": "2026-11-29T17:09:39Z",
+ "tijd": "2026-11-30T00:47:41Z",
  "ok": true,
  "melding": "ok",
  "log": [
   "ENG1: 14 duels met odds",
-  "GER1: 10 duels met odds",
-  "ESP1: 15 duels met odds",
-  "ITA1: 17 duels met odds",
-  "FRA1: 10 duels met odds",
-  "POR1: 6 duels met odds",
-  "BEL1: 2 duels met odds",
-  "NED1: 10 duels met odds",
-  "TUR1: 6 duels met odds",
-  "POL1: 7 duels met odds",
+  "GER1: 9 duels met odds",
+  "ESP1: 13 duels met odds",
+  "ITA1: 16 duels met odds",
+  "FRA1: 17 duels met odds",
+  "POR1: 4 duels met odds",
+  "BEL1: 0 duels met odds",
+  "NED1: 12 duels met odds",
+  "TUR1: 8 duels met odds",
+  "POL1: 9 duels met odds",
   "NED2: 5 duels met odds",
   "UCL: 0 duels met odds",
   "UEL: 0 duels met odds",
   "UECL: 0 duels met odds",
   "UNL: programma 180 duels ('UEFA Nations League')",
   "UNL: 0 duels met odds",
-  "Kambi (Unibet, Jack's, LeoVegas): 432 regels opgehaald, 89 duels gekoppeld",
-  "verzoeken gebruikt: 35, over volgens API: 7363"
+  "Kambi (Unibet, Jack's, LeoVegas): 420 regels opgehaald, 88 duels gekoppeld",
+  "verzoeken gebruikt: 36, over volgens API: 7464"
  ]
 }
