@@ -12888,7 +12888,21 @@
   "ev": 0.0349,
   "minOdds": 3.732,
   "stake": 2,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.38,
+    3.53,
+    3.05
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.343,
+    3.484,
+    2.938
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1575247|ou|3.5|1",
@@ -13149,5 +13163,31 @@
   "minOdds": 2.793,
   "stake": 2,
   "ref": "gemiddelde bookmakers"
+ },
+ {
+  "id": "1557488|1x2|-|0",
+  "at": "2026-12-01T23:11:04.708Z",
+  "c": "ENG1",
+  "d": "2026-12-02",
+  "t": "21:15",
+  "ko": "2026-12-02T20:15:00Z",
+  "h": "Bournemouth",
+  "a": "Brighton",
+  "src": "api",
+  "fid": "1557488",
+  "div": null,
+  "mk": "1x2",
+  "line": null,
+  "side": 0,
+  "label": "1 Bournemouth",
+  "odds": 2.25,
+  "bm": "Jacks",
+  "p": 0.4591,
+  "pMarkt": 0.4443,
+  "pModel": 0.5433,
+  "ev": 0.0329,
+  "minOdds": 2.244,
+  "stake": 3,
+  "ref": "Pinnacle"
  }
 ]
