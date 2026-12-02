@@ -7930,7 +7930,21 @@
   "ev": 0.0974,
   "minOdds": 2.628,
   "stake": 7,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.36,
+    3.92,
+    2.84
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.312,
+    3.804,
+    2.769
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1557490|ah|-1|1",
@@ -7956,7 +7970,19 @@
   "ev": 0.0693,
   "minOdds": 1.955,
   "stake": 10,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.93,
+    1.97
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.924,
+    1.9
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1584477|1x2|-|2",
@@ -8334,7 +8360,19 @@
   "ev": 0.0728,
   "minOdds": 1.912,
   "stake": 10,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.99,
+    1.92
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.928,
+    1.902
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1557490|dc|-|2",
@@ -8360,7 +8398,21 @@
   "ev": 0.0645,
   "minOdds": 2.535,
   "stake": 5,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.58,
+    4.64,
+    5.37
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.572,
+    4.432,
+    5.149
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1584467|ou|4.5|0",
@@ -8464,7 +8516,19 @@
   "ev": 0.0527,
   "minOdds": 2.25,
   "stake": 5,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.75,
+    2.14
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.719,
+    2.146
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1636349|1x2|-|2",
@@ -9048,7 +9112,21 @@
   "ev": 0.0349,
   "minOdds": 1.523,
   "stake": 8,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.31,
+    5.76,
+    10.06
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.312,
+    5.336,
+    9.244
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1636301|1x2|-|2",
@@ -9552,7 +9630,21 @@
   "ev": 0.0312,
   "minOdds": 1.458,
   "stake": 8,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.4,
+    5.76,
+    6.69
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.402,
+    5.382,
+    6.268
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1551906|1x2|-|2",
@@ -12070,7 +12162,21 @@
   "ev": 0.0413,
   "minOdds": 5.539,
   "stake": 1,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.66,
+    4.35,
+    4.99
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.642,
+    4.152,
+    4.828
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1557489|1x2|-|0",
@@ -12096,7 +12202,21 @@
   "ev": 0.0576,
   "minOdds": 4.48,
   "stake": 2,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    3.98,
+    3.71,
+    1.96
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    3.859,
+    3.601,
+    1.928
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1552829|ah|0.5|1",
@@ -12262,7 +12382,21 @@
   "ev": 0.0813,
   "minOdds": 3.001,
   "stake": 5,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.2,
+    3.65,
+    3.31
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.161,
+    3.546,
+    3.202
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1575547|ah|-2|1",
@@ -12326,7 +12460,19 @@
   "ev": 0.0348,
   "minOdds": 1.91,
   "stake": 5,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.68,
+    2.29
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.678,
+    2.202
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1584487|1x2|-|2",
@@ -13188,6 +13334,46 @@
   "ev": 0.0329,
   "minOdds": 2.244,
   "stake": 3,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.2,
+    3.65,
+    3.31
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.161,
+    3.546,
+    3.202
+   ],
+   "bron": "laatste API-waarneming"
+  }
+ },
+ {
+  "id": "1552846|dnb|0|1",
+  "at": "2026-12-02T22:03:32.100Z",
+  "c": "FRA1",
+  "d": "2026-12-12",
+  "t": "20:45",
+  "ko": "2026-12-12T19:45:00Z",
+  "h": "Angers",
+  "a": "Strasbourg",
+  "src": "api",
+  "fid": "1552846",
+  "div": null,
+  "mk": "dnb",
+  "line": 0,
+  "side": 1,
+  "label": "Strasbourg draw no bet (AH 0)",
+  "odds": 1.53,
+  "bm": "Bet365",
+  "p": 0.6797,
+  "pMarkt": 0.661,
+  "pModel": 0.7743,
+  "ev": 0.0303,
+  "minOdds": 1.529,
+  "stake": 9,
+  "ref": "gemiddelde bookmakers"
  }
 ]
