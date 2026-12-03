@@ -12760,7 +12760,21 @@
   "ev": 0.0328,
   "minOdds": 4.588,
   "stake": 1,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.75,
+    3.99,
+    4.75
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.731,
+    3.806,
+    4.627
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1551912|1x2|-|0",
@@ -13375,5 +13389,57 @@
   "minOdds": 1.529,
   "stake": 9,
   "ref": "gemiddelde bookmakers"
+ },
+ {
+  "id": "1550235|1x2|-|0",
+  "at": "2026-12-03T21:49:29.179Z",
+  "c": "ITA1",
+  "d": "2026-12-13",
+  "t": "18:00",
+  "ko": "2026-12-13T17:00:00Z",
+  "h": "Parma",
+  "a": "Fiorentina",
+  "src": "api",
+  "fid": "1550235",
+  "div": null,
+  "mk": "1x2",
+  "line": null,
+  "side": 0,
+  "label": "1 Parma",
+  "odds": 5.2,
+  "bm": "Jacks",
+  "p": 0.2002,
+  "pMarkt": 0.1945,
+  "pModel": 0.2339,
+  "ev": 0.041,
+  "minOdds": 5.145,
+  "stake": 1,
+  "ref": "Pinnacle"
+ },
+ {
+  "id": "1575248|1x2|-|2",
+  "at": "2026-12-03T21:49:29.179Z",
+  "c": "GER1",
+  "d": "2026-12-13",
+  "t": "17:30",
+  "ko": "2026-12-13T16:30:00Z",
+  "h": "1899 Hoffenheim",
+  "a": "Bayern München",
+  "src": "api",
+  "fid": "1575248",
+  "div": null,
+  "mk": "1x2",
+  "line": null,
+  "side": 2,
+  "label": "2 Bayern Munich",
+  "odds": 1.53,
+  "bm": "Bet365",
+  "p": 0.6755,
+  "pMarkt": 0.6498,
+  "pModel": 0.7973,
+  "ev": 0.0335,
+  "minOdds": 1.525,
+  "stake": 8,
+  "ref": "Pinnacle"
  }
 ]
