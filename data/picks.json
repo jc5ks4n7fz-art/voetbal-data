@@ -10690,7 +10690,21 @@
   "ev": 0.1442,
   "minOdds": 2.25,
   "stake": 10,
-  "ref": "gemiddelde bookmakers"
+  "ref": "gemiddelde bookmakers",
+  "close": {
+   "ref": [
+    2.42,
+    3.57,
+    2.83
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.342,
+    3.499,
+    2.758
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1575236|1x2|-|2",
@@ -11840,7 +11854,21 @@
   "ev": 0.056,
   "minOdds": 4.223,
   "stake": 2,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.98,
+    3.81,
+    3.71
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.953,
+    3.629,
+    3.619
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1552836|1x2|-|0",
@@ -12180,7 +12208,19 @@
   "ev": 0.0829,
   "minOdds": 1.872,
   "stake": 10,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.03,
+    1.86
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.957,
+    1.853
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1551906|1x2|-|1",
@@ -13278,7 +13318,21 @@
   "ev": 0.0376,
   "minOdds": 1.956,
   "stake": 5,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.86,
+    3.71,
+    4.11
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.882,
+    3.624,
+    3.916
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1550220|1x2|-|0",
@@ -13384,7 +13438,19 @@
   "ev": 0.0334,
   "minOdds": 1.964,
   "stake": 4,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2,
+    1.88
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.929,
+    1.906
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1570479|1x2|-|0",
@@ -13530,7 +13596,21 @@
   "ev": 0.0569,
   "minOdds": 5.818,
   "stake": 2,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    1.39,
+    5.34,
+    6.15
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    1.38,
+    5.099,
+    6.273
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1584489|ou|2.5|1",
@@ -13672,7 +13752,21 @@
   "ev": 0.0392,
   "minOdds": 2.775,
   "stake": 3,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    2.67,
+    3.3,
+    2.71
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    2.627,
+    3.242,
+    2.604
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1584490|1x2|-|2",
