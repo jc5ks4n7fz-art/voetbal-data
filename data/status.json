@@ -1,7 +1,7 @@
 {
- "tijd": "2026-12-06 23:24 UTC",
- "ok": true,
- "melding": "ok",
+ "tijd": "2026-12-07 15:25 UTC",
+ "ok": false,
+ "melding": "RuntimeError: API-fout bij players {'team': 33, 'season': 2026, 'page': 1}: {\"plan\": \"Free plans do not have access to this season, try from 2022 to 2024.\"}",
  "log": [
   "ENG1 2026: API-fout bij fixtures {'league': 39, 'season': 2026}: {\"plan\": \"Free plans do not have access to this season, try from 2022 to 2024.\"}",
   "GER1 2026: API-fout bij fixtures {'league': 78, 'season': 2026}: {\"plan\": \"Free plans do not have access to this season, try from 2022 to 2024.\"}",
@@ -32,12 +32,11 @@
   "blessures UEL 2026: API-fout bij injuries {'league': 3, 'season': 2026}: {\"plan\": \"Free plans do not have access to this season, try from 20",
   "blessures UECL 2026: API-fout bij injuries {'league': 848, 'season': 2026}: {\"plan\": \"Free plans do not have access to this season, try from ",
   "blessures 2026: 0 meldingen",
-  "0 gespeelde duels zonder statistieken",
-  "opstellingen: 0 duels opgehaald, 0 nog te doen, 6670 met opstelling",
-  "verzoeken gebruikt: 28, over volgens API: None; duels met xG: 9319"
+  "verzoeken gebruikt: 29, over volgens API: None; duels met xG: 9319",
+  "FOUT: RuntimeError: API-fout bij players {'team': 33, 'season': 2026, 'page': 1}: {\"plan\": \"Free plans do not have access to this season, try from 2022 to 2024.\"}"
  ],
  "duels": 13832,
  "met_xg": 9319,
- "verzoeken": 28,
+ "verzoeken": 29,
  "over": null
 }
