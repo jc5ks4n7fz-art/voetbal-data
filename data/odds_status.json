@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-09T05:03:59Z",
+ "tijd": "2026-12-09T21:42:35Z",
  "ok": false,
  "melding": "RuntimeError: API-fout bij odds {'league': 39, 'season': 2026, 'page': 1}: {\"plan\": \"Free plans do not have access to this season, try from 2022 to 2024.\"}",
  "log": [
