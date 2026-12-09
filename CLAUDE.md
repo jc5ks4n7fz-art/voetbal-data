@@ -16,6 +16,7 @@ bron/            ← de master van de pagina; wijzig hier, nooit in een gebouwde
                  DEFAULT_SETTINGS
   p3b_value.js   markt + model: devig (power), blendP, matchValue, valueBets, predictMatch, pouleAdvice,
                  blessures (injFor/applyInj), terugblik (reviewRows), Mijn bets
+  p4b_strategie.js  pagina "Strategie" (statische tekst uit het strategie-document)
   p4_ui.js       alle pagina's en knoppen (render, onClick, onChange, pageWeek, pageReview, pageMyBets, …),
                  boot() met settings-migraties (modelRev)
   bouw.py        plakt de delen aan elkaar + sluit update_data.py en waarde.js in als <script type="text/x-…">

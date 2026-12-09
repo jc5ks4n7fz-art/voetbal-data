@@ -60,7 +60,7 @@ function render() {
     <div class="brand"><span class="mark" aria-hidden="true"></span><div><h1>Voetbalvoorspeller</h1><p>Poisson/Dixon-Coles · Elo · Monte Carlo</p></div></div>
     <div class="topctl">
       <label class="seasonsel">Seizoen <select id="seasonSel" data-change="season">${Object.keys(S.seasons).sort().map(k => `<option value="${k}" ${k === sid ? 'selected' : ''}>${k}${S.seasons[k].status === 'afgesloten' ? ' (archief)' : k === S.active ? ' (actief)' : ''}</option>`).join('')}</select></label>
-      <nav class="pages">${[['week', 'Komende wedstrijden'], ['review', 'Terugblik'], ['mybets', 'Mijn bets'], ['value', 'Waarde'], ['rank', 'Ranglijst'], ['data', 'Data'], ['seasons', 'Seizoenen'], ['settings', 'Instellingen'], ['help', 'Uitleg']].map(([k, l]) => `<button class="pg ${ui.page === k ? 'on' : ''}" data-act="page" data-v="${k}">${l}</button>`).join('')}
+      <nav class="pages">${[['week', 'Komende wedstrijden'], ['review', 'Terugblik'], ['mybets', 'Mijn bets'], ['value', 'Waarde'], ['strategie', 'Strategie'], ['rank', 'Ranglijst'], ['data', 'Data'], ['seasons', 'Seizoenen'], ['settings', 'Instellingen'], ['help', 'Uitleg']].map(([k, l]) => `<button class="pg ${ui.page === k ? 'on' : ''}" data-act="page" data-v="${k}">${l}</button>`).join('')}
       <button class="pg" data-act="theme" title="Licht/donker wisselen">Thema</button></nav>
     </div>
   </header>
@@ -600,7 +600,7 @@ function viewBacktest(sid, cid) {
 }
 
 // ---------- pagina's ----------
-function renderPage() { return ({week: pageWeek, review: pageReview, mybets: pageMyBets, value: pageValue, rank: pageRank, data: pageData, seasons: pageSeasons, settings: pageSettings, help: pageHelp}[ui.page] || pageRank)(); }
+function renderPage() { return ({week: pageWeek, review: pageReview, mybets: pageMyBets, value: pageValue, strategie: pageStrategie, rank: pageRank, data: pageData, seasons: pageSeasons, settings: pageSettings, help: pageHelp}[ui.page] || pageRank)(); }
 function pageRank() {
   const sid = SID();
   const tabs = `<div class="tabs">${[['clubs', 'Clubs Europa'], ['leagues', 'Competitiesterkte'], ['nations', 'Landen (Elo)']].map(([k, l]) => `<button class="${ui.rank === k ? 'on' : ''}" data-act="rank" data-v="${k}">${l}</button>`).join('')}</div>`;
