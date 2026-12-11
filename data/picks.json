@@ -13949,5 +13949,31 @@
   "minOdds": 1.525,
   "stake": 8,
   "ref": "Pinnacle"
+ },
+ {
+  "id": "BEL1|Beveren|Cercle Brugge|2026-12-12|1x2|-|2",
+  "at": "2026-12-11T23:56:21.478Z",
+  "c": "BEL1",
+  "d": "2026-12-12",
+  "t": "20:45",
+  "ko": "2026-12-12T19:45:00Z",
+  "h": "Beveren",
+  "a": "Cercle Brugge",
+  "src": "fd",
+  "fid": null,
+  "div": "B1",
+  "mk": "1x2",
+  "line": null,
+  "side": 2,
+  "label": "2 Cercle Brugge",
+  "odds": 2.9,
+  "bm": "Bet365",
+  "p": 0.3555,
+  "pMarkt": 0.3411,
+  "pModel": 0.4411,
+  "ev": 0.031,
+  "minOdds": 2.897,
+  "stake": 2,
+  "ref": "Betfair Exchange"
  }
 ]
