@@ -13896,7 +13896,17 @@
   "ev": 0.0303,
   "minOdds": 1.529,
   "stake": 9,
-  "ref": "gemiddelde bookmakers"
+  "ref": "gemiddelde bookmakers",
+  "close": {
+   "ref": null,
+   "refN": "Pinnacle",
+   "gem": [
+    3.652,
+    3.774,
+    1.938
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1550235|1x2|-|0",
