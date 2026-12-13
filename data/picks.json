@@ -13932,7 +13932,21 @@
   "ev": 0.041,
   "minOdds": 5.145,
   "stake": 1,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    4.73,
+    4.09,
+    1.68
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    4.61,
+    4.037,
+    1.686
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "1575248|1x2|-|2",
@@ -13958,7 +13972,21 @@
   "ev": 0.0335,
   "minOdds": 1.525,
   "stake": 8,
-  "ref": "Pinnacle"
+  "ref": "Pinnacle",
+  "close": {
+   "ref": [
+    5.14,
+    5.16,
+    1.5
+   ],
+   "refN": "Pinnacle",
+   "gem": [
+    5.076,
+    4.92,
+    1.528
+   ],
+   "bron": "laatste API-waarneming"
+  }
  },
  {
   "id": "BEL1|Beveren|Cercle Brugge|2026-12-12|1x2|-|2",
