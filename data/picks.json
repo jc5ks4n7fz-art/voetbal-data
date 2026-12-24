@@ -14063,5 +14063,31 @@
     1.74
    ]
   }
+ },
+ {
+  "id": "BEL1|Gent|Antwerp|2026-12-27|1x2|-|2",
+  "at": "2026-12-24T17:27:36.216Z",
+  "c": "BEL1",
+  "d": "2026-12-27",
+  "t": "18:30",
+  "ko": "2026-12-27T17:30:00Z",
+  "h": "Gent",
+  "a": "Antwerp",
+  "src": "fd",
+  "fid": null,
+  "div": "B1",
+  "mk": "1x2",
+  "line": null,
+  "side": 2,
+  "label": "2 Antwerp",
+  "odds": 4.75,
+  "bm": "Bet365",
+  "p": 0.2198,
+  "pMarkt": 0.2147,
+  "pModel": 0.2491,
+  "ev": 0.0439,
+  "minOdds": 4.687,
+  "stake": 1,
+  "ref": "Betfair Exchange"
  }
 ]
