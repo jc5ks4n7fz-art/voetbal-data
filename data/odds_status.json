@@ -1,9 +1,9 @@
 {
- "tijd": "2026-12-26T09:05:43Z",
+ "tijd": "2026-12-26T16:39:06Z",
  "ok": false,
  "melding": "RuntimeError: API-fout bij odds {'league': 39, 'season': 2026, 'page': 1}: {\"plan\": \"Free plans do not have access to this season, try from 2022 to 2024.\"}",
  "log": [
-  "Kambi (Unibet, Jack's, LeoVegas): 495 regels opgehaald, 0 duels gekoppeld",
+  "Kambi (Unibet, Jack's, LeoVegas): 474 regels opgehaald, 0 duels gekoppeld",
   "verzoeken gebruikt: 1, over volgens API: None"
  ]
 }
