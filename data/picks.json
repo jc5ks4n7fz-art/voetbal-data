@@ -14088,6 +14088,19 @@
   "ev": 0.0439,
   "minOdds": 4.687,
   "stake": 1,
-  "ref": "Betfair Exchange"
+  "ref": "Betfair Exchange",
+  "close": {
+   "ref": [
+    1.61,
+    4.4,
+    6.2
+   ],
+   "refN": "Betfair Exchange",
+   "gem": [
+    1.53,
+    4.1,
+    5.31
+   ]
+  }
  }
 ]
