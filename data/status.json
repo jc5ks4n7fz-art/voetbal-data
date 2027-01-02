@@ -1,5 +1,5 @@
 {
- "tijd": "2027-01-01 22:46 UTC",
+ "tijd": "2027-01-02 11:30 UTC",
  "ok": false,
  "melding": "RuntimeError: API-fout bij players {'team': 33, 'season': 2026, 'page': 1}: {\"plan\": \"Free plans do not have access to this season, try from 2023 to 2025.\"}",
  "log": [
